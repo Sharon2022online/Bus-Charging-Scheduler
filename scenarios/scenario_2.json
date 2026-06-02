@@ -1,0 +1,172 @@
+{
+  "scenario_name": "Bunched start",
+  "global_constraints": {
+    "battery_range_km": 240,
+    "charging_time_min": 25,
+    "speed_kmph": 60
+  },
+  "weights": {
+    "individual": 1.0,
+    "operator": 1.0,
+    "overall": 1.0
+  },
+  "route": {
+    "stops": [
+      {
+        "id": "A",
+        "type": "charging_station"
+      },
+      {
+        "id": "B",
+        "type": "charging_station"
+      },
+      {
+        "id": "C",
+        "type": "charging_station"
+      },
+      {
+        "id": "D",
+        "type": "charging_station"
+      }
+    ],
+    "segments": [
+      {
+        "from": "A",
+        "to": "B",
+        "distance_km": 100
+      },
+      {
+        "from": "B",
+        "to": "C",
+        "distance_km": 120
+      },
+      {
+        "from": "C",
+        "to": "D",
+        "distance_km": 100
+      }
+    ]
+  },
+  "buses": [
+    {
+      "id": "bus-BK-01",
+      "operator": "kpn",
+      "departure_time": "19:00",
+      "direction": "forward"
+    },
+    {
+      "id": "bus-BK-02",
+      "operator": "freshbus",
+      "departure_time": "19:08",
+      "direction": "forward"
+    },
+    {
+      "id": "bus-BK-03",
+      "operator": "flixbus",
+      "departure_time": "19:16",
+      "direction": "forward"
+    },
+    {
+      "id": "bus-BK-04",
+      "operator": "kpn",
+      "departure_time": "19:24",
+      "direction": "forward"
+    },
+    {
+      "id": "bus-BK-05",
+      "operator": "freshbus",
+      "departure_time": "19:32",
+      "direction": "forward"
+    },
+    {
+      "id": "bus-BK-06",
+      "operator": "flixbus",
+      "departure_time": "19:40",
+      "direction": "forward"
+    },
+    {
+      "id": "bus-BK-07",
+      "operator": "kpn",
+      "departure_time": "19:48",
+      "direction": "forward"
+    },
+    {
+      "id": "bus-BK-08",
+      "operator": "freshbus",
+      "departure_time": "20:03",
+      "direction": "forward"
+    },
+    {
+      "id": "bus-BK-09",
+      "operator": "flixbus",
+      "departure_time": "20:18",
+      "direction": "forward"
+    },
+    {
+      "id": "bus-BK-10",
+      "operator": "kpn",
+      "departure_time": "20:33",
+      "direction": "forward"
+    },
+    {
+      "id": "bus-KB-01",
+      "operator": "freshbus",
+      "departure_time": "19:00",
+      "direction": "reverse"
+    },
+    {
+      "id": "bus-KB-02",
+      "operator": "flixbus",
+      "departure_time": "19:08",
+      "direction": "reverse"
+    },
+    {
+      "id": "bus-KB-03",
+      "operator": "kpn",
+      "departure_time": "19:16",
+      "direction": "reverse"
+    },
+    {
+      "id": "bus-KB-04",
+      "operator": "freshbus",
+      "departure_time": "19:24",
+      "direction": "reverse"
+    },
+    {
+      "id": "bus-KB-05",
+      "operator": "flixbus",
+      "departure_time": "19:32",
+      "direction": "reverse"
+    },
+    {
+      "id": "bus-KB-06",
+      "operator": "kpn",
+      "departure_time": "19:40",
+      "direction": "reverse"
+    },
+    {
+      "id": "bus-KB-07",
+      "operator": "freshbus",
+      "departure_time": "19:48",
+      "direction": "reverse"
+    },
+    {
+      "id": "bus-KB-08",
+      "operator": "flixbus",
+      "departure_time": "20:03",
+      "direction": "reverse"
+    },
+    {
+      "id": "bus-KB-09",
+      "operator": "kpn",
+      "departure_time": "20:18",
+      "direction": "reverse"
+    },
+    {
+      "id": "bus-KB-10",
+      "operator": "freshbus",
+      "departure_time": "20:33",
+      "direction": "reverse"
+    }
+  ]
+}
