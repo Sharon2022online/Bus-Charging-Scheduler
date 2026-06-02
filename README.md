@@ -1,71 +1,187 @@
-# EV Bus Charging Scheduler
+# 🚌 EV Bus Charging Scheduler
 
-## Overview
+A smart electric bus charging coordination simulator built using Python and Streamlit.
 
-The EV Bus Charging Scheduler is a simulation dashboard designed to model electric bus charging coordination across multiple charging stations under varying operational conditions.
-
-The system simulates:
-
-* EV bus movement
-* charging station allocation
-* congestion handling
-* charger contention
-* operator fairness
-* scheduling optimization
-
-The project provides multiple operational scenarios to analyze how charger demand affects wait times, utilization, and overall system efficiency.
+This project models how electric buses move across transit routes, consume battery, wait for chargers, and compete for limited charging infrastructure under multiple operational scenarios.
 
 ---
 
-# Features
+# 🚀 Live Demo
 
-* Multiple simulation scenarios
-* Smart charger allocation
-* Fairness-aware scheduling
-* Congestion analysis
-* Charging timeline visualization
+Add your deployed Streamlit link here:
+
+```bash
+https://ev-bus-charging.streamlit.app
+```
+
+---
+
+# ✨ Features
+
+* Multi-bus EV scheduling simulation
+* Charger contention management
+* Fairness-aware operator scheduling
+* Route visualization dashboard
+* Charging timeline analytics
+* Station congestion analysis
 * Operator wait-time comparison
-* Bus delay rankings
-* Interactive Streamlit dashboard
+* Multi-scenario simulation engine
+* Interactive Streamlit UI
 
 ---
 
-# Scenarios
+# 🧠 Problem Statement
 
-## Scenario 1 — Even Spacing
+As public transport systems transition toward electric mobility, charging infrastructure becomes a major operational bottleneck.
 
-Balanced bus departures with moderate load distribution.
+This project simulates:
 
-## Scenario 2 — Bunched Start
+* buses traveling along routes
+* battery depletion
+* charging station allocation
+* charger congestion
+* operational delays
+* fairness across multiple operators
 
-Clustered departures causing early charging congestion.
-
-## Scenario 3 — Asymmetric Load
-
-Uneven directional demand creating charger imbalance.
-
-## Scenario 4 — Operator-Heavy
-
-One operator dominates fleet usage to test fairness handling.
-
-## Scenario 5 — Worst Case Convergence
-
-Extreme simultaneous charger contention scenario.
+The scheduler dynamically assigns chargers based on availability and operator wait conditions.
 
 ---
 
-# Tech Stack
+# 🏗️ System Architecture
+
+## Core Modules
+
+### `app.py`
+
+Main Streamlit dashboard UI.
+
+### `engine/scheduler.py`
+
+Core scheduling engine responsible for:
+
+* battery tracking
+* charger assignment
+* charging wait calculations
+* event scheduling
+
+### `utils/loader.py`
+
+Loads scenario configuration files.
+
+### `utils/time_utils.py`
+
+Time conversion and manipulation helpers.
+
+### `utils/route_utils.py`
+
+Route direction and reverse-route utilities.
+
+### `scenarios/`
+
+Contains multiple transit simulation scenarios.
+
+---
+
+# 📊 Simulation Scenarios
+
+| Scenario   | Description                   |
+| ---------- | ----------------------------- |
+| Scenario 1 | Even bus spacing              |
+| Scenario 2 | Bunched departures            |
+| Scenario 3 | Asymmetric route load         |
+| Scenario 4 | Operator-heavy traffic        |
+| Scenario 5 | Worst-case charger congestion |
+
+---
+
+# ⚙️ Technologies Used
 
 * Python
 * Streamlit
 * Pandas
 * Matplotlib
+* Plotly
 
 ---
 
-# Project Structure
+# 📈 Dashboard Analytics
 
-```text
+The application provides:
+
+* Live charger utilization
+* Charging timelines
+* Bus delay rankings
+* Station congestion metrics
+* Operator wait-time analysis
+* Route activity tracking
+
+---
+
+# 🧮 Scheduling Logic
+
+The scheduler evaluates:
+
+* charger availability time
+* bus battery range
+* operator congestion penalties
+* charging duration
+* travel distance
+
+The best charger is selected dynamically using weighted scheduling logic.
+
+---
+
+# ▶️ Run Locally
+
+## Clone Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/bus-charging-scheduler.git
+```
+
+## Enter Project
+
+```bash
+cd bus-charging-scheduler
+```
+
+## Create Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+## Activate Environment
+
+### Windows
+
+```bash
+venv\Scripts\activate
+```
+
+### Mac/Linux
+
+```bash
+source venv/bin/activate
+```
+
+## Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+## Run Streamlit App
+
+```bash
+streamlit run app.py
+```
+
+---
+
+# 📁 Project Structure
+
+```bash
 bus-charging-scheduler/
 │
 ├── app.py
@@ -74,12 +190,6 @@ bus-charging-scheduler/
 │
 ├── engine/
 │   └── scheduler.py
-│
-├── models/
-│   ├── bus.py
-│   ├── route.py
-│   ├── stop.py
-│   └── scenario.py
 │
 ├── scenarios/
 │   ├── scenario_1.json
@@ -92,60 +202,22 @@ bus-charging-scheduler/
 │   ├── loader.py
 │   ├── route_utils.py
 │   └── time_utils.py
-│
-└── assets/
-    └── screenshots/
 ```
 
 ---
 
-# Installation
+# 🔮 Future Improvements
 
-Clone the repository:
-
-```bash
-git clone <your-repo-url>
-cd bus-charging-scheduler
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Run the application:
-
-```bash
-streamlit run app.py
-```
+* Real-time charger animation
+* AI-based charging prediction
+* GTFS transit integration
+* Multi-depot optimization
+* Battery degradation simulation
+* Advanced scheduling algorithms
+* Exportable reports
 
 ---
 
-# Dashboard Analytics
+# 👨‍💻 Author
 
-The dashboard provides:
-
-* Charger utilization overview
-* Charging timelines
-* Congestion analysis
-* Operator comparison charts
-* Bus delay rankings
-* Detailed route schedules
-
----
-
-# Future Improvements
-
-* Real-time simulation playback
-* Predictive congestion handling
-* Dynamic rerouting
-* Battery degradation modeling
-* Interactive map visualization
-* AI-based charging optimization
-
----
-
-# Author
-
-Developed as an EV fleet scheduling and congestion analysis simulation project using Streamlit and Python.
+Developed as a transit electrification and scheduling simulation project using Python and Streamlit.
